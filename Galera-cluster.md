@@ -97,3 +97,14 @@ The most important value is:
     | wsrep_ready                  | ON                                   |
 If wsrep_ready is ON, it works! You also have to check the wsrep_cluster_size parameter. If wsrep_ready is ON and wsrep_cluster_size is egal to number of the nodes, then your cluster is properly working.
 
+To get cluster size execute this command:
+```
+MariaDB [(none)]> SHOW STATUS LIKE 'wsrep_cluster_size' ;
++--------------------+-------+
+| Variable_name      | Value |
++--------------------+-------+
+| wsrep_cluster_size | 3     |
++--------------------+-------+
+1 row in set (0.00 sec)
+```
+
