@@ -107,4 +107,4 @@ MariaDB [(none)]> SHOW STATUS LIKE 'wsrep_cluster_size' ;
 +--------------------+-------+
 1 row in set (0.00 sec)
 ```
-
+### Manage cluster:
