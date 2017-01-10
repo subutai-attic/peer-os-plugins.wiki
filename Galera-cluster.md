@@ -12,7 +12,8 @@ Galera Replication is a synchronous multi-master replication plug-in for InnoDB.
 
 ### Working with cluster
 Enter the MySQL shell: 
-default password: ****root
+
+default password: **root**
 ```
 root@Container1:/# mysql -u root -p
 Enter password: 
