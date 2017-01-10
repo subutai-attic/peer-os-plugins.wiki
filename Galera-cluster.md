@@ -95,7 +95,7 @@ MariaDB [(none)]> SHOW STATUS LIKE 'wsrep%';
 The most important value is:
 
     | wsrep_ready                  | ON                                   |
-If wsrep_ready is ON, it works! You also have to check the wsrep_cluster_size parameter. If wsrep_ready is ON and wsrep_cluster_size is egal to number of the nodes, then your cluster is properly working.
+If wsrep_ready is ON, it works! You also have to check the wsrep_cluster_size parameter. If wsrep_ready is ON and wsrep_cluster_size is egual to number of the nodes, then your cluster is properly working.
 
 To get cluster size execute this command:
 ```
