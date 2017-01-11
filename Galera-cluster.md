@@ -125,4 +125,8 @@ Stop node:
 ```
 service mysql stop
 ```
+Status node:
+```
+service mysql status
+```
 
