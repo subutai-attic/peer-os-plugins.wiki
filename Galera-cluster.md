@@ -12,7 +12,7 @@ Galera Replication is a synchronous multi-master replication plug-in for InnoDB.
 
 ### Prerequisites
 Minimum:
-* 3 nodes in environment
+* **3 nodes** in environment
 * **1GB of RAM.** Provisioning enough memory for your data set is essential to prevent performance degradation and crashes. Memory usage for clusters is difficult to predict so be sure to allow plenty.
 * **1GHz single core CPU**
 * **100 Mbps network connectivity**
