@@ -141,5 +141,5 @@ You can easily add node. Plugin will reconfigure cluster for you:
 
 Delete node:
 
-Need click one button:
+Need click one button and confirm your action:
 [[images/galera.png]]
