@@ -132,5 +132,3 @@ service mysql status
 
 Add node:
 You can easily add node to cluster using our plugin:
-
-![](https://drive.google.com/file/d/0ByxpxVZoqedDbGMtVG5uSThhNk0/view?usp=sharing)
