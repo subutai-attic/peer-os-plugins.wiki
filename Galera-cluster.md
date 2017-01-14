@@ -117,6 +117,10 @@ MariaDB [(none)]> SHOW STATUS LIKE 'wsrep_cluster_size' ;
 1 row in set (0.00 sec)
 ```
 ### Manage cluster:
+
+For managing cluster from plugin, user should go to *Manage* tab. From there you check out nodes statuses, start and stop them.
+Also if you want manually manage nodes, need execute below commands in particular container:
+
 Start node:
 ```
 service mysql start
