@@ -137,9 +137,9 @@ service mysql status
 Add node:
 
 You can easily add node. Plugin will reconfigure cluster for you:
-[[images/galera2.png]]
+[[galera2.png]]
 
 Delete node:
 
 Need click one button and confirm your action:
-[[images/galera.png]]
+[[galera.png]]
